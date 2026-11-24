@@ -11,13 +11,20 @@
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/powershell/)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen?style=flat-square)](#)
 
-**[English](#-english)** · **[Русский](#-русский)**
+**[English](#english)** · **[Русский](#русский)**
 
 </div>
 
+| | |
+|---|---|
+| Platform | Windows 10/11, PowerShell 5.1 |
+| License | Apache-2.0 |
+| Download | [ZIP of the repository](https://github.com/Mahiron-hq/uac-switch/archive/refs/heads/main.zip) |
+| Languages | English, Russian |
+
 ---
 
-## 🇬🇧 English
+## English
 
 Switches UAC between the stock behaviour and a mode without "Do you want to allow
 this app to make changes" prompts. The values present before the first change are
@@ -107,7 +114,7 @@ A restart is needed only when `EnableLUA` changes.
 
 ---
 
-## 🇷🇺 Русский
+## Русский
 
 Переключает UAC между стандартным поведением и режимом без окон «Разрешить этому
 приложению вносить изменения на устройстве?». Исходные настройки сохраняются перед
