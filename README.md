@@ -2,25 +2,24 @@
 
 # uac-switch
 
-**Toggle Windows User Account Control prompts with a double click, and restore the original settings exactly**
-<br>
-**Переключение окон контроля учётных записей Windows двойным щелчком с точным возвратом исходных настроек**
+---
 
-[![License](https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)](#)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/powershell/)
-[![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen?style=flat-square)](#)
+<p align="center">
+<b>Toggle Windows User Account Control prompts with a double click, and restore the original settings exactly</b><br>
+<b>Переключение окон контроля учётных записей Windows двойным щелчком с точным возвратом исходных настроек</b>
+</p>
 
-**[English](#english)** · **[Русский](#русский)**
+<p align="center">
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square" alt="License"></a>
+<a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-555?style=flat-square" alt="Platform"></a>
+<a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-5.1-blue?style=flat-square" alt="PowerShell"></a>
+</p>
+
+<p align="center">
+<b><a href="#english">English</a></b> · <b><a href="#русский">Русский</a></b>
+</p>
 
 </div>
-
-| | |
-|---|---|
-| Platform | Windows 10/11, PowerShell 5.1 |
-| License | Apache-2.0 |
-| Download | [ZIP of the repository](https://github.com/Mahiron-hq/uac-switch/archive/refs/heads/main.zip) |
-| Languages | English, Russian |
 
 ---
 
@@ -33,6 +32,16 @@ saved and written back exactly as they were.
 > **Warning.** Both modes weaken system protection: any program, malware included,
 > gets administrator rights without your knowledge. Enable a mode only when you need
 > it and restore the settings afterwards.
+
+### Contents
+
+- [Modes](#modes)
+- [Requirements](#requirements)
+- [Usage](#usage)
+- [How it works](#how-it-works)
+- [Limitations](#limitations)
+- [Exit codes](#exit-codes)
+- [Privacy](#privacy)
 
 ### Modes
 
@@ -52,9 +61,14 @@ Programs still start with standard rights until they request elevation or you pi
 **Full mode.** UAC is off. Every program an administrator starts gets full rights
 at once.
 
+### Requirements
+
+- Windows 10 or 11 (Home included)
+- Windows PowerShell 5.1 (ships with Windows)
+
 ### Usage
 
-1. Download the repository and keep all files in one folder.
+1. [Download the repository](https://github.com/Mahiron-hq/uac-switch/archive/refs/heads/main.zip) and keep all files in one folder.
 2. Double-click the `.bat` you need.
 3. Confirm administrator rights. This is the last prompt you will see.
 4. If the mode needs a restart, it begins in 15 seconds. Run `shutdown /a` to cancel it.
@@ -99,11 +113,6 @@ A restart is needed only when `EnableLUA` changes.
   administrator password, and the modes do not change that user's rights.
 - Antivirus software may flag scripts that disable UAC as potentially unwanted.
 
-### Requirements
-
-- Windows 10 or 11 (Home included)
-- Windows PowerShell 5.1 (ships with Windows)
-
 ### Exit codes
 
 | Code | Meaning |
@@ -111,6 +120,10 @@ A restart is needed only when `EnableLUA` changes.
 | 0 | Success |
 | 1 | Failure, details are shown in the window |
 | 1223 | The elevation prompt was cancelled, nothing was changed |
+
+### Privacy
+
+uac-switch collects nothing and sends nothing: it works without a network connection. It only changes the three registry values above and keeps its backup in `%ProgramData%\UacMode`.
 
 ---
 
@@ -123,6 +136,16 @@ A restart is needed only when `EnableLUA` changes.
 > **Внимание.** Оба режима ослабляют защиту системы: любая программа, в том числе
 > вредоносная, получает права администратора без вашего ведома. Включайте режим,
 > только когда он действительно нужен, и возвращайте настройки после работы.
+
+### Содержание
+
+- [Режимы](#режимы)
+- [Требования](#требования)
+- [Использование](#использование)
+- [Как это работает](#как-это-работает)
+- [Ограничения](#ограничения)
+- [Коды завершения](#коды-завершения)
+- [Конфиденциальность](#конфиденциальность)
 
 ### Режимы
 
@@ -143,9 +166,14 @@ A restart is needed only when `EnableLUA` changes.
 **Полный режим.** UAC выключен. Каждая программа, запущенная администратором,
 сразу получает полные права.
 
+### Требования
+
+- Windows 10 или 11 (включая Home)
+- Windows PowerShell 5.1 (входит в систему)
+
 ### Использование
 
-1. Скачайте репозиторий и сохраните все файлы в одну папку.
+1. [Скачайте репозиторий](https://github.com/Mahiron-hq/uac-switch/archive/refs/heads/main.zip) и сохраните все файлы в одну папку.
 2. Запустите нужный `.bat` двойным щелчком.
 3. Подтвердите права администратора: это окно появится в последний раз.
 4. Если режим требует перезагрузки, она начнётся через 15 секунд.
@@ -194,11 +222,6 @@ A restart is needed only when `EnableLUA` changes.
 - Антивирусы могут помечать скрипты, отключающие UAC, как потенциально
   нежелательные.
 
-### Требования
-
-- Windows 10 или 11 (включая Home)
-- Windows PowerShell 5.1 (входит в систему)
-
 ### Коды завершения
 
 | Код | Значение |
@@ -207,8 +230,20 @@ A restart is needed only when `EnableLUA` changes.
 | 1 | Ошибка, подробности выводятся в окне |
 | 1223 | Запрос прав администратора отменён, ничего не изменено |
 
+### Конфиденциальность
+
+uac-switch ничего не собирает и никуда не отправляет: сеть ему не нужна. Он меняет только три параметра реестра из таблицы выше и хранит свою копию в `%ProgramData%\UacMode`.
+
 ---
 
 ## License / Лицензия
 
-[Apache License 2.0](LICENSE). Copyright 2026 Lev Burmistrov (Mahiron-hq).
+- Code / Код: [Apache License 2.0](LICENSE)
+
+---
+
+<div align="center">
+<sub>Copyright © 2026 Lev Burmistrov (Mahiron-hq)</sub>
+<br>
+<sub>Mahiron.HQ@protonmail.com | <a href="https://t.me/mahiron_hq">t.me/mahiron_hq</a></sub>
+</div>
