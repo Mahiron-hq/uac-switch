@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square" alt="License"></a>
-<a href="#requirements"><img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-555?style=flat-square" alt="Platform"></a>
-<a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-5.1-blue?style=flat-square" alt="PowerShell"></a>
+<a href="LICENSE"><img src="assets/badges/license.svg" alt="License"></a>
+<a href="#requirements"><img src="assets/badges/platform.svg" alt="Platform"></a>
+<a href="https://learn.microsoft.com/powershell/"><img src="assets/badges/powershell.svg" alt="PowerShell"></a>
 </p>
 
 <p align="center">
